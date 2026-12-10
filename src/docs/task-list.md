@@ -109,4 +109,5 @@
 - \[x\] **콘솔 및 프로덕션 빌드 검증 (`NFR-05`):** 브라우저 콘솔 에러·경고 0건을 확인하고 `npm run lint` 및 `npm run build`를 오류 없이 통과시킨다.
 - \[x\] **이미지 최적화 점검 (`NFR-05`):** 모든 `next/image`에 뷰포트 그리드 열 수에 맞는 `sizes` 속성이 지정되어 있는지 확인한다.
 - \[ \] **QA 체크리스트 전수 점검 (`qa-checklist.md`):** `src/docs/.ai/qa-checklist.md`의 1\~8장 항목을 하나씩 실행하며 모두 체크한다.
-- \[ \] **GitHub Push 및 Vercel 배포 (`NFR-05`):** 최신 코드와 `src/docs/` 문서를 GitHub에 Push하고 Vercel에 배포한 뒤, 실제 배포 URL에서 `/`, `/category/sports`, `/category/intellectual`, `/category/artistic`, 404, 이미지 로딩 및 반응형 동작을 최종 확인한다.
+- \[ \] **README 프로젝트 안내 갱신:** 기본 템플릿 안내를 프로젝트 소개·주요 기능·로컬 실행 방법·기술 스택으로 교체하고, 배포된 라이브 데모 URL을 추가한다.
+- \[x\] **GitHub Push 및 Vercel 배포 (`NFR-05`):** 최신 코드와 `src/docs/` 문서를 GitHub에 Push하고 Vercel에 배포한 뒤, 실제 배포 URL에서 `/`, `/category/sports`, `/category/intellectual`, `/category/artistic`, 404, 이미지 로딩 및 반응형 동작을 최종 확인한다.
