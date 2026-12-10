@@ -8,7 +8,6 @@ interface HobbyThumbnailProps {
   src: string;
   alt: string;
   sizes: string;
-  priority: boolean;
 }
 
 /**
@@ -18,7 +17,6 @@ export default function HobbyThumbnail({
   src,
   alt,
   sizes,
-  priority,
 }: HobbyThumbnailProps) {
   const [hasFailed, setHasFailed] = useState(false);
 
@@ -38,7 +36,6 @@ export default function HobbyThumbnail({
           src={src}
           alt={alt}
           fill
-          priority={priority}
           sizes={sizes}
           onError={() => setHasFailed(true)}
           className="object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-105"

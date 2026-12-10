@@ -22,9 +22,8 @@ export default function HobbyGrid({
 
   return (
     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-3 lg:gap-6 xl:grid-cols-4">
-      {hobbies.map((hobby, index) => (
-        // 첫 번째 카드는 화면 최상단(Above the fold) LCP 요소이므로 우선 로딩 처리
-        <HobbyCard key={hobby.id} hobby={hobby} priority={index === 0} />
+      {hobbies.map((hobby) => (
+        <HobbyCard key={hobby.id} hobby={hobby} />
       ))}
     </div>
   );
