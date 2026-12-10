@@ -46,6 +46,7 @@ export default function HobbyExplorer({ hobbies }: HobbyExplorerProps) {
       <HobbyGrid
         hobbies={filteredHobbies}
         onResetFilter={() => setSelectedCategory('all')}
+        eagerCardCount={4}
       />
     </section>
   );

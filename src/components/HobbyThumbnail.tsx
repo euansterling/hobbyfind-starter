@@ -8,6 +8,7 @@ interface HobbyThumbnailProps {
   src: string;
   alt: string;
   sizes: string;
+  loading?: 'eager' | 'lazy';
 }
 
 /**
@@ -17,6 +18,7 @@ export default function HobbyThumbnail({
   src,
   alt,
   sizes,
+  loading = 'lazy',
 }: HobbyThumbnailProps) {
   const [hasFailed, setHasFailed] = useState(false);
 
@@ -36,6 +38,7 @@ export default function HobbyThumbnail({
           src={src}
           alt={alt}
           fill
+          loading={loading}
           sizes={sizes}
           onError={() => setHasFailed(true)}
           className="object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-105"

@@ -56,7 +56,11 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         <CategoryFilter current={slug} mode="link" />
       </div>
       <section aria-label={`${category.label} 취미 목록`}>
-        <HobbyGrid hobbies={hobbies} resetHref="/" />
+        <HobbyGrid
+          hobbies={hobbies}
+          resetHref="/"
+          eagerCardCount={4}
+        />
       </section>
     </div>
   );

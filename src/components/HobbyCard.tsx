@@ -11,12 +11,13 @@ const CATEGORY_BADGE_CLASS: Record<CategorySlug, string> = {
 
 interface HobbyCardProps {
   hobby: Hobby;
+  loading?: 'eager' | 'lazy';
 }
 
 /**
  * 개별 취미 정보를 표시하는 비클릭 정보 카드.
  */
-export default function HobbyCard({ hobby }: HobbyCardProps) {
+export default function HobbyCard({ hobby, loading = 'lazy' }: HobbyCardProps) {
   const categoryMeta = getCategoryMeta(hobby.category);
 
   return (
@@ -25,6 +26,7 @@ export default function HobbyCard({ hobby }: HobbyCardProps) {
         src={hobby.thumbnail}
         alt={`${hobby.name} 취미 썸네일`}
         sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
+        loading={loading}
       />
       <div className="p-4">
         <span

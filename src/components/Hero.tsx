@@ -65,6 +65,8 @@ export default function Hero() {
               src="/thumbnails/running.jpg"
               alt="조깅하는 사람"
               fill
+              loading="eager"
+              fetchPriority="high"
               sizes="(max-width: 767px) 58vw, 32vw"
               className="object-cover"
             />
