@@ -46,11 +46,11 @@
 
 가장 얇은 골격을 바로 띄울 수 있도록 데이터 계약과 디자인 토큰을 먼저 준비한다.
 
-- \[ \] **환경 및 버전 확인 (`ADR-001`, `NFR-06`):** Next.js(App Router), React, TypeScript, Tailwind CSS, `framer-motion`, `lucide-react` 설치 및 버전을 확인하고 `UTF-8`·한국어 UI 기준을 맞춘다.
-- \[ \] **정적 데이터 모델 및 18개 취미 정의 (`BR-02`, `ADR-001`):** `src/data/hobbies.ts`에 `CategorySlug` (`'sports' | 'intellectual' | 'artistic'`), `Hobby` 인터페이스, 카테고리 메타(라벨·소개 문구), 운동형(6)·지능형(6)·예술형(6) 고정 18개 취미와 한 줄 설명(`description`), 조회 헬퍼 함수를 작성한다.
-- \[ \] **로컬 썸네일 에셋 매핑 확인 (`BR-02`):** `prd.md` 3.5.2 경로(`/thumbnails/running.jpg` 등 18개 파일)와 `public/thumbnails/` 실제 파일명이 100% 일치하는지 확인한다.
-- \[ \] **디자인 토큰 및 레이아웃 기반 설정 (`ADR-004`):** `globals.css` 및 `tailwind.config.ts`에 등록된 브랜드·카테고리 컬러 토큰을 유지한 채 `Pretendard` 폰트, `lang="ko"` 한국어 설정, 최대 폭 `1280px` 규칙을 적용하고 `providers.tsx`의 `ThemeProvider` 다크모드 자동 전환이 `#F7F5EF` 배경을 덮어쓰지 않도록 정리한다.
-- \[ \] **Skeleton 0 검증:** `npm run dev` 실행 시 컴파일 에러가 없고 `hobbies.ts`에서 18개 항목과 3개 카테고리 메타가 정상 import 되는지 확인한다.
+- \[x\] **환경 및 버전 확인 (`ADR-001`, `NFR-06`):** Next.js(App Router), React, TypeScript, Tailwind CSS, `framer-motion`, `lucide-react` 설치 및 버전을 확인하고 `UTF-8`·한국어 UI 기준을 맞춘다.
+- \[x\] **정적 데이터 모델 및 18개 취미 정의 (`BR-02`, `ADR-001`):** `src/data/hobbies.ts`에 `CategorySlug` (`'sports' | 'intellectual' | 'artistic'`), `Hobby` 인터페이스, 카테고리 메타(라벨·소개 문구), 운동형(6)·지능형(6)·예술형(6) 고정 18개 취미와 한 줄 설명(`description`), 조회 헬퍼 함수를 작성한다.
+- \[x\] **로컬 썸네일 에셋 매핑 확인 (`BR-02`):** `prd.md` 3.5.2 경로(`/thumbnails/running.jpg` 등 18개 파일)와 `public/thumbnails/` 실제 파일명이 100% 일치하는지 확인한다.
+- \[x\] **디자인 토큰 및 레이아웃 기반 설정 (`ADR-004`):** `globals.css` 및 `tailwind.config.ts`에 등록된 브랜드·카테고리 컬러 토큰을 유지한 채 `Pretendard` 폰트, `lang="ko"` 한국어 설정, 최대 폭 `1280px` 규칙을 적용하고 `providers.tsx`의 `ThemeProvider` 다크모드 자동 전환이 `#F7F5EF` 배경을 덮어쓰지 않도록 정리한다.
+- \[x\] **Skeleton 0 검증:** `npm run dev` 실행 시 컴파일 에러가 없고 `hobbies.ts`에서 18개 항목과 3개 카테고리 메타가 정상 import 되는지 확인한다.
 
 ---
 
