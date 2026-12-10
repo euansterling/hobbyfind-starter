@@ -4,58 +4,87 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 3.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 3.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 3.9%;
-    --primary: 0 0% 9%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 0 0% 96.1%;
-    --secondary-foreground: 0 0% 9%;
-    --muted: 0 0% 96.1%;
-    --muted-foreground: 0 0% 45.1%;
-    --accent: 0 0% 96.1%;
-    --accent-foreground: 0 0% 9%;
+    /* Brand — design.md §2.1 */
+    --forest: 157 29.3% 22.7%; /* #294B3E */
+    --sage: 123 14.3% 72.5%; /* #AFC3B0 */
+    --cream: 45 33.3% 95.3%; /* #F7F5EF */
+    --coral: 13 72.6% 65.7%; /* #E78368 */
+    --peach: 18 67.2% 88%; /* #F5D8CC */
+
+    /* Surface */
+    --surface: 0 0% 100%; /* #FFFFFF */
+    --surface-secondary: 48 25% 92.2%; /* #F0EEE6 */
+
+    /* Text */
+    --ink: 156 16.5% 17.8%; /* #26352F */
+    --ink-secondary: 142 5% 42.9%; /* #68736C */
+    --ink-muted: 113 3.8% 58.4%; /* #929991 */
+    --ink-inverse: 0 0% 100%; /* #FFFFFF */
+
+    /* Category — design.md §2.2 */
+    --category-sports: 15 63.1% 59.6%; /* #D97757 */
+    --category-sports-bg: 18 65.7% 93.1%; /* #F9E9E2 */
+    --category-intellectual: 210 22.4% 54.5%; /* #718BA5 */
+    --category-intellectual-bg: 207 33.3% 93.5%; /* #E9EFF4 */
+    --category-artistic: 311 16.4% 55.9%; /* #A17C9A */
+    --category-artistic-bg: 308 23.5% 93.3%; /* #F2EAF1 */
+
+    --background: var(--cream);
+    --foreground: var(--ink);
+    --card: var(--surface);
+    --card-foreground: var(--ink);
+    --popover: var(--surface);
+    --popover-foreground: var(--ink);
+    --primary: var(--forest);
+    --primary-foreground: var(--ink-inverse);
+    --primary-light: var(--sage);
+    --secondary: var(--cream);
+    --secondary-foreground: var(--ink);
+    --muted: var(--surface-secondary);
+    --muted-foreground: var(--ink-secondary);
+    --accent: var(--coral);
+    --accent-foreground: var(--ink-inverse);
+    --accent-light: var(--peach);
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89.8%;
-    --input: 0 0% 89.8%;
-    --ring: 0 0% 3.9%;
+    --border: 45 18.8% 87.5%; /* #E5E2D9 */
+    --input: 45 18.8% 87.5%;
+    --ring: var(--forest);
     --radius: 0.5rem;
-    --chart-1: 12 76% 61%;
-    --chart-2: 173 58% 39%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
+    --chart-1: var(--coral);
+    --chart-2: var(--forest);
+    --chart-3: var(--category-intellectual);
+    --chart-4: var(--sage);
+    --chart-5: var(--category-artistic);
   }
 
   .dark {
-    --background: 0 0% 3.9%;
-    --foreground: 0 0% 98%;
-    --card: 0 0% 3.9%;
-    --card-foreground: 0 0% 98%;
-    --popover: 0 0% 3.9%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 0 0% 98%;
-    --primary-foreground: 0 0% 9%;
-    --secondary: 0 0% 14.9%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 14.9%;
-    --muted-foreground: 0 0% 63.9%;
-    --accent: 0 0% 14.9%;
-    --accent-foreground: 0 0% 98%;
+    --background: 157 29.3% 10%;
+    --foreground: var(--cream);
+    --card: 157 24% 14%;
+    --card-foreground: var(--cream);
+    --popover: 157 24% 14%;
+    --popover-foreground: var(--cream);
+    --primary: var(--sage);
+    --primary-foreground: var(--forest);
+    --primary-light: var(--sage);
+    --secondary: 157 18% 16%;
+    --secondary-foreground: var(--cream);
+    --muted: 157 18% 16%;
+    --muted-foreground: 123 10% 72%;
+    --accent: var(--coral);
+    --accent-foreground: var(--ink-inverse);
+    --accent-light: var(--peach);
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 14.9%;
-    --input: 0 0% 14.9%;
-    --ring: 0 0% 83.1%;
-    --chart-1: 220 70% 50%;
-    --chart-2: 160 60% 45%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%;
+    --border: 157 12% 22%;
+    --input: 157 12% 22%;
+    --ring: var(--sage);
+    --chart-1: var(--coral);
+    --chart-2: var(--sage);
+    --chart-3: var(--category-intellectual);
+    --chart-4: var(--peach);
+    --chart-5: var(--category-artistic);
   }
 }
 
