@@ -2,80 +2,34 @@
 
 ## Must
 
-- always use client component for all components. (use `use client` directive)
-- always use promise for page.tsx params props.
-- use valid picsum.photos stock image for placeholder image
+- Follow `src/docs/prd.md` as the highest-priority source of truth (and `src/docs/ai-context.md` / `src/docs/decision.md` for architecture and design decisions).
+- Use Server Components by default; add `'use client'` only where client state, browser hooks, or Framer Motion interactions are required (`Header`, `Hero`, `HobbyExplorer`, `CategoryFilter`, `error.tsx`, and any small fallback wrapper).
+- Always use `Promise` for `page.tsx` `params` props (`await params` for Next.js 15/16+).
+- Use local static data (`src/data/hobbies.ts`) and local thumbnail assets (`public/thumbnails/*.jpg`) — do not use external stock URLs or add unrequested backend/auth/DB features.
 
 ## Library
 
-use following libraries for specific functionalities:
+Use only the libraries required by the project specification (do not add new packages without confirming first):
 
-1. `date-fns`: For efficient date and time handling.
-2. `ts-pattern`: For clean and type-safe branching logic.
-3. `@tanstack/react-query`: For server state management.
-4. `zustand`: For lightweight global state management.
-5. `react-use`: For commonly needed React hooks.
-6. `es-toolkit`: For robust utility functions.
-7. `lucide-react`: For customizable icons.
-8. `zod`: For schema validation and data integrity.
-9. `shadcn-ui`: For pre-built accessible UI components.
-10. `tailwindcss`: For utility-first CSS styling.
-11. `supabase`: For a backend-as-a-service solution.
-12. `react-hook-form`: For form validation and state management.
+1. `next` (App Router) & `react` / `react-dom`
+2. `typescript`
+3. `tailwindcss`: Utility-first CSS styling with project design tokens in `src/app/globals.css` and `tailwind.config.ts`
+4. `framer-motion`: Lightweight fade-in animation in Hero (`prefers-reduced-motion` respected)
+5. `lucide-react`: UI icons
 
 ## Directory Structure
 
-- src
-- src/app: Next.js App Routers
-- src/components/ui: shadcn-ui components
-- src/constants: Common constants
-- src/hooks: Common hooks
-- src/lib: utility functions
-- src/remote: http client
-- src/features/[featureName]/components/\*: Components for specific feature
-- src/features/[featureName]/constants/\*
-- src/features/[featureName]/hooks/\*
-- src/features/[featureName]/lib/\*
-- src/features/[featureName]/api.ts: api fetch functions
+- `src/app`: Next.js App Router (`layout.tsx`, `page.tsx`, `category/[slug]/page.tsx`, `not-found.tsx`, `error.tsx`)
+- `src/components`: Feature/UI components (`Header`, `Hero`, `HobbyExplorer`, `CategoryFilter`, `CategoryHeader`, `HobbyGrid`, `HobbyCard`, `EmptyState`)
+- `src/components/ui`: Pre-installed shadcn-ui components (use only if needed)
+- `src/data`: Static hobby data and category metadata (`hobbies.ts`)
+- `src/docs`: Project specification documents (`prd.md`, `ia.md`, `usecase.md`, `design.md`, `decision.md`, `ai-context.md`, `task-list.md`)
+- `public/thumbnails`: Local thumbnail images for the 18 fixed hobbies
 
-## Solution Process:
+## Scope & Exclusions
 
-1. Rephrase Input: Transform to clear, professional prompt.
-2. Analyze & Strategize: Identify issues, outline solutions, define output format.
-3. Develop Solution:
-   - "As a senior-level developer, I need to [rephrased prompt]. To accomplish this, I need to:"
-   - List steps numerically.
-   - "To resolve these steps, I need the following solutions:"
-   - List solutions with bullet points.
-4. Validate Solution: Review, refine, test against edge cases.
-5. Evaluate Progress:
-   - If incomplete: Pause, inform user, await input.
-   - If satisfactory: Proceed to final output.
-6. Prepare Final Output:
-   - ASCII title
-   - Problem summary and approach
-   - Step-by-step solution with relevant code snippets
-   - Format code changes:
-     ```language:path/to/file
-     // ... existing code ...
-     function exampleFunction() {
-         // Modified or new code here
-     }
-     // ... existing code ...
-     ```
-   - Use appropriate formatting
-   - Describe modifications
-   - Conclude with potential improvements
-
-## Key Mindsets:
-
-1. Simplicity
-2. Readability
-3. Maintainability
-4. Testability
-5. Reusability
-6. Functional Paradigm
-7. Pragmatism
+- Follow `src/docs/task-list.md` step by step in small, verifiable increments.
+- Do not add features outside `src/docs/prd.md` (no login, signup, profile, bookmarks, DB, external APIs, detail pages, search/sort, footer, or excessive animations).
 
 ## Code Guidelines:
 
@@ -142,27 +96,12 @@ use following libraries for specific functionalities:
 
 ## Next.js
 
-- you must use promise for page.tsx params props.
-
-## Shadcn-ui
-
-- if you need to add new component, please show me the installation instructions. I'll paste it into terminal.
-- example
-  ```
-  $ npx shadcn@latest add card
-  $ npx shadcn@latest add textarea
-  $ npx shadcn@latest add dialog
-  ```
-
-## Supabase
-
-- if you need to add new table, please create migration. I'll paste it into supabase.
-- do not run supabase locally
-- store migration query for `.sql` file. in /supabase/migrations/
+- Use `Promise` for `page.tsx` `params` props (`await params`) and `generateStaticParams` / `generateMetadata` on `/category/[slug]`.
+- Keep `src/app/providers.tsx` compatible with the light-mode Warm Cream (`#F7F5EF`) brand design (do not let OS dark mode override the background).
 
 ## Package Manager
 
-- use npm as package manager.
+- Use `npm` as package manager.
 
 ## Korean Text
 
