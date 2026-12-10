@@ -10,12 +10,14 @@ const CATEGORY_BADGE_CLASS: Record<CategorySlug, string> = {
 
 interface HobbyCardProps {
   hobby: Hobby;
+  /** LCP(Largest Contentful Paint) 대상 이미지의 우선 로딩 여부 */
+  priority?: boolean;
 }
 
 /**
  * 개별 취미 정보를 표시하는 비클릭 정보 카드.
  */
-export default function HobbyCard({ hobby }: HobbyCardProps) {
+export default function HobbyCard({ hobby, priority = false }: HobbyCardProps) {
   const categoryMeta = getCategoryMeta(hobby.category);
 
   return (
@@ -25,6 +27,7 @@ export default function HobbyCard({ hobby }: HobbyCardProps) {
           src={hobby.thumbnail}
           alt={`${hobby.name} 취미 썸네일`}
           fill
+          priority={priority}
           sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 25vw"
           className="object-cover transition-transform duration-300 group-hover:scale-105"
         />
