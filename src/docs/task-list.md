@@ -62,9 +62,9 @@
 - \[x\] **루트 레이아웃 연결 (`FR-01`, `NFR-06`):** `src/app/layout.tsx` (`Server`)에 `Header`와 기본 배경 `#F7F5EF`, 한국어 메타데이터를 설정한다.
 - \[x\] **취미 카드 및 그리드 기본 구현 (`FR-05`, `FR-07`, `FR-09`):** `src/components/HobbyCard.tsx`와 `src/components/HobbyGrid.tsx`를 구현하여 4:3 `next/image`(`object-cover`, `sizes` 지정), 카테고리 배지, 취미명, 한 줄 설명을 카드 형태로 렌더링한다 (상세 페이지 이동·북마크 미구현).
 - \[x\] **루트 페이지 골격 (`FR-05`, `UC-01`):** `src/app/page.tsx` (`Server`)에서 18개 전체 취미 카드를 `HobbyGrid`로 렌더링한다.
-- \[ \] **카테고리별 전용 페이지 골격 (`FR-03`, `FR-08`, `FR-09`, `UC-03`, `BR-03`):** `src/app/category/[slug]/page.tsx` (`Server`)에 `generateStaticParams`(3개 slug), `generateMetadata`, `await params`(Next.js 15+ 대응), 유효하지 않은 slug에 대한 `notFound()` 호출을 구현하고 `CategoryHeader`(카테고리명, 소개 문구, 홈으로 돌아가는 링크)와 해당 카테고리 6개 카드 그리드를 연결한다.
-- \[ \] **404 기본 경로 연결 (`ST-01`, `ST-02`, `UC-05`, `EC-01`):** `src/app/not-found.tsx`를 구현해 잘못된 URL 및 존재하지 않는 slug 접근 시 안내 문구와 홈(`/`) 이동 링크를 제공한다.
-- \[ \] **Skeleton 1 End-to-End 검증:** 브라우저에서 `/` (18개) → Top Bar `운동형`/`지능형`/`예술형` 클릭(각 6개 + 홈 링크) → 로고/홈 링크 클릭(`/`) → `/category/unknown` 및 `/unknown` (404)까지 전체 흐름이 끊김 없이 작동하는지 확인한다.
+- \[x\] **카테고리별 전용 페이지 골격 (`FR-03`, `FR-08`, `FR-09`, `UC-03`, `BR-03`):** `src/app/category/[slug]/page.tsx` (`Server`)에 `generateStaticParams`(3개 slug), `generateMetadata`, `await params`(Next.js 15+ 대응), 유효하지 않은 slug에 대한 `notFound()` 호출을 구현하고 `CategoryHeader`(카테고리명, 소개 문구, 홈으로 돌아가는 링크)와 해당 카테고리 6개 카드 그리드를 연결한다.
+- \[x\] **404 기본 경로 연결 (`ST-01`, `ST-02`, `UC-05`, `EC-01`):** `src/app/not-found.tsx`를 구현해 잘못된 URL 및 존재하지 않는 slug 접근 시 안내 문구와 홈(`/`) 이동 링크를 제공한다.
+- \[x\] **Skeleton 1 End-to-End 검증:** 브라우저에서 `/` (18개) → Top Bar `운동형`/`지능형`/`예술형` 클릭(각 6개 + 홈 링크) → 로고/홈 링크 클릭(`/`) → `/category/unknown` 및 `/unknown` (404)까지 전체 흐름이 끊김 없이 작동하는지 확인한다.
 
 ---
 
