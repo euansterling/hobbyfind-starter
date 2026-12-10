@@ -51,14 +51,20 @@ const config = {
           sports: {
             DEFAULT: 'hsl(var(--category-sports) / <alpha-value>)',
             bg: 'hsl(var(--category-sports-bg) / <alpha-value>)',
+            foreground:
+              'hsl(var(--category-sports-foreground) / <alpha-value>)',
           },
           intellectual: {
             DEFAULT: 'hsl(var(--category-intellectual) / <alpha-value>)',
             bg: 'hsl(var(--category-intellectual-bg) / <alpha-value>)',
+            foreground:
+              'hsl(var(--category-intellectual-foreground) / <alpha-value>)',
           },
           artistic: {
             DEFAULT: 'hsl(var(--category-artistic) / <alpha-value>)',
             bg: 'hsl(var(--category-artistic-bg) / <alpha-value>)',
+            foreground:
+              'hsl(var(--category-artistic-foreground) / <alpha-value>)',
           },
         },
         primary: {

@@ -4,9 +4,10 @@ import { CategoryMeta, CategorySlug } from '@/data/hobbies';
 import { cn } from '@/lib/utils';
 
 const CATEGORY_PILL_CLASS: Record<CategorySlug, string> = {
-  sports: 'bg-category-sports-bg text-category-sports',
-  intellectual: 'bg-category-intellectual-bg text-category-intellectual',
-  artistic: 'bg-category-artistic-bg text-category-artistic',
+  sports: 'bg-category-sports-bg text-category-sports-foreground',
+  intellectual:
+    'bg-category-intellectual-bg text-category-intellectual-foreground',
+  artistic: 'bg-category-artistic-bg text-category-artistic-foreground',
 };
 
 interface CategoryHeaderProps {

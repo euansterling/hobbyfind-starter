@@ -21,20 +21,22 @@ const FILTER_OPTIONS: readonly FilterOption[] = [
 
 const ACTIVE_CHIP_CLASS: Record<FilterValue, string> = {
   all: 'border-forest bg-forest text-ink-inverse',
-  sports: 'border-category-sports bg-category-sports text-ink-inverse',
+  sports:
+    'border-category-sports-foreground bg-category-sports-bg text-category-sports-foreground',
   intellectual:
-    'border-category-intellectual bg-category-intellectual text-ink-inverse',
-  artistic: 'border-category-artistic bg-category-artistic text-ink-inverse',
+    'border-category-intellectual-foreground bg-category-intellectual-bg text-category-intellectual-foreground',
+  artistic:
+    'border-category-artistic-foreground bg-category-artistic-bg text-category-artistic-foreground',
 };
 
 const INACTIVE_CHIP_CLASS: Record<FilterValue, string> = {
   all: 'border-border bg-surface text-ink hover:bg-surface-secondary',
   sports:
-    'border-border bg-surface text-ink hover:border-category-sports/40 hover:bg-category-sports-bg hover:text-category-sports',
+    'border-border bg-surface text-ink hover:border-category-sports-foreground/40 hover:bg-category-sports-bg hover:text-category-sports-foreground',
   intellectual:
-    'border-border bg-surface text-ink hover:border-category-intellectual/40 hover:bg-category-intellectual-bg hover:text-category-intellectual',
+    'border-border bg-surface text-ink hover:border-category-intellectual-foreground/40 hover:bg-category-intellectual-bg hover:text-category-intellectual-foreground',
   artistic:
-    'border-border bg-surface text-ink hover:border-category-artistic/40 hover:bg-category-artistic-bg hover:text-category-artistic',
+    'border-border bg-surface text-ink hover:border-category-artistic-foreground/40 hover:bg-category-artistic-bg hover:text-category-artistic-foreground',
 };
 
 const BASE_CHIP_CLASS =

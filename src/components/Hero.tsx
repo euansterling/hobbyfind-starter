@@ -31,7 +31,7 @@ export default function Hero() {
         className="grid items-center gap-10 md:grid-cols-2 md:gap-12"
       >
         <div className="max-w-xl">
-          <p className="mb-4 text-sm font-semibold text-category-sports">
+          <p className="mb-4 text-sm font-semibold text-forest">
             나만의 취미를 찾아보세요
           </p>
           <h1
@@ -69,7 +69,7 @@ export default function Hero() {
               sizes="(max-width: 767px) 58vw, 32vw"
               className="object-cover"
             />
-            <span className="absolute bottom-3 left-3 rounded-full bg-category-sports-bg px-3 py-1.5 text-xs font-semibold text-category-sports">
+            <span className="absolute bottom-3 left-3 rounded-full bg-category-sports-bg px-3 py-1.5 text-xs font-semibold text-category-sports-foreground">
               운동형
             </span>
           </div>
@@ -82,7 +82,7 @@ export default function Hero() {
               sizes="(max-width: 767px) 42vw, 24vw"
               className="object-cover"
             />
-            <span className="absolute bottom-3 left-3 rounded-full bg-category-intellectual-bg px-3 py-1.5 text-xs font-semibold text-category-intellectual">
+            <span className="absolute bottom-3 left-3 rounded-full bg-category-intellectual-bg px-3 py-1.5 text-xs font-semibold text-category-intellectual-foreground">
               지능형
             </span>
           </div>
@@ -95,7 +95,7 @@ export default function Hero() {
               sizes="(max-width: 767px) 42vw, 24vw"
               className="object-cover"
             />
-            <span className="absolute bottom-3 left-3 rounded-full bg-category-artistic-bg px-3 py-1.5 text-xs font-semibold text-category-artistic">
+            <span className="absolute bottom-3 left-3 rounded-full bg-category-artistic-bg px-3 py-1.5 text-xs font-semibold text-category-artistic-foreground">
               예술형
             </span>
           </div>

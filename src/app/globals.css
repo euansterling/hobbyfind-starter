@@ -24,10 +24,13 @@
     /* Category — design.md §2.2 */
     --category-sports: 15 63.1% 59.6%; /* #D97757 */
     --category-sports-bg: 18 65.7% 93.1%; /* #F9E9E2 */
+    --category-sports-foreground: 13.9 61.4% 34.5%; /* #8E3B22 */
     --category-intellectual: 210 22.4% 54.5%; /* #718BA5 */
     --category-intellectual-bg: 207 33.3% 93.5%; /* #E9EFF4 */
+    --category-intellectual-foreground: 209.4 25.1% 38.2%; /* #49627A */
     --category-artistic: 311 16.4% 55.9%; /* #A17C9A */
     --category-artistic-bg: 308 23.5% 93.3%; /* #F2EAF1 */
+    --category-artistic-foreground: 311.6 16.1% 37.8%; /* #70516A */
 
     --background: var(--cream);
     --foreground: var(--ink);
