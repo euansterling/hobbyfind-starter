@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import CategoryFilter from '@/components/CategoryFilter';
 import CategoryHeader from '@/components/CategoryHeader';
 import HobbyGrid from '@/components/HobbyGrid';
 import {
@@ -51,8 +52,11 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   return (
     <div className="mx-auto max-w-content px-4 py-8 sm:px-6 md:py-12 lg:px-10">
       <CategoryHeader category={category} />
+      <div className="mb-6 md:mb-8">
+        <CategoryFilter current={slug} mode="link" />
+      </div>
       <section aria-label={`${category.label} 취미 목록`}>
-        <HobbyGrid hobbies={hobbies} />
+        <HobbyGrid hobbies={hobbies} resetHref="/" />
       </section>
     </div>
   );

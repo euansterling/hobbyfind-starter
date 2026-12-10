@@ -72,11 +72,11 @@
 
 작동하는 뼈대 위에 루트 페이지의 제자리 필터링(`state`)과 카테고리 페이지의 이동형 필터(`link`)를 덧붙인다.
 
-- \[ \] **공통 필터 컴포넌트 구현 (`FR-06`, `FR-10`, `ADR-002`):** `src/components/CategoryFilter.tsx` (`Client`)를 구현하여 `전체`, `운동형`, `지능형`, `예술형` 4개 Pill 칩을 렌더링하고 `mode='state'`(버튼 동작)와 `mode='link'`(라우트 이동)를 명확히 분리한다.
-- \[ \] **루트 제자리 필터링 연결 (`FR-06`, `UC-02`, `AF-01`, `ADR-002`):** `src/components/HobbyExplorer.tsx` (`Client`)에 `selectedCategory` 상태(`'all' | CategorySlug`, 초기값 `'all'`)를 두고, 칩 선택 시 URL(`/`)·Top Bar·스크롤 위치를 유지한 채 카드 목록만 즉시 갱신되도록 `app/page.tsx`와 연결한다.
-- \[ \] **카테고리 페이지 이동형 필터 연결 (`FR-10`, `UC-03`, `UC-04`, `AF-02`, `ADR-002`):** `app/category/[slug]/page.tsx`에 `CategoryFilter` (`mode='link'`)를 배치하여 현재 카테고리는 `active` 표시, 다른 카테고리 칩은 해당 전용 페이지 이동, `전체` 칩은 `/`로 이동하도록 연결한다.
-- \[ \] **빈 상태(Empty State) 방어 UI (`ST-03`, `EC-03`, `ADR-005`):** `src/components/EmptyState.tsx`를 구현하고 `HobbyGrid`에서 항목이 0건일 때 안내 문구와 `전체 보기` 복구 액션을 표시하도록 연결한다.
-- \[ \] **Iteration 2 검증 (`UC-02`, `UC-03`, `AF-01`, `AF-02`):** 루트에서 필터 전환 시 URL(`/`)과 스크롤이 유지되는지, 카테고리 페이지에서 필터 칩 클릭 시 해당 URL로 이동하고 브라우저 뒤로가기(`AF-02`)가 정상 복원되는지 확인한다.
+- \[x\] **공통 필터 컴포넌트 구현 (`FR-06`, `FR-10`, `ADR-002`):** `src/components/CategoryFilter.tsx` (`Client`)를 구현하여 `전체`, `운동형`, `지능형`, `예술형` 4개 Pill 칩을 렌더링하고 `mode='state'`(버튼 동작)와 `mode='link'`(라우트 이동)를 명확히 분리한다.
+- \[x\] **루트 제자리 필터링 연결 (`FR-06`, `UC-02`, `AF-01`, `ADR-002`):** `src/components/HobbyExplorer.tsx` (`Client`)에 `selectedCategory` 상태(`'all' | CategorySlug`, 초기값 `'all'`)를 두고, 칩 선택 시 URL(`/`)·Top Bar·스크롤 위치를 유지한 채 카드 목록만 즉시 갱신되도록 `app/page.tsx`와 연결한다.
+- \[x\] **카테고리 페이지 이동형 필터 연결 (`FR-10`, `UC-03`, `UC-04`, `AF-02`, `ADR-002`):** `app/category/[slug]/page.tsx`에 `CategoryFilter` (`mode='link'`)를 배치하여 현재 카테고리는 `active` 표시, 다른 카테고리 칩은 해당 전용 페이지 이동, `전체` 칩은 `/`로 이동하도록 연결한다.
+- \[x\] **빈 상태(Empty State) 방어 UI (`ST-03`, `EC-03`, `ADR-005`):** `src/components/EmptyState.tsx`를 구현하고 `HobbyGrid`에서 항목이 0건일 때 안내 문구와 `전체 보기` 복구 액션을 표시하도록 연결한다.
+- \[x\] **Iteration 2 검증 (`UC-02`, `UC-03`, `AF-01`, `AF-02`):** 루트에서 필터 전환 시 URL(`/`)과 스크롤이 유지되는지, 카테고리 페이지에서 필터 칩 클릭 시 해당 URL로 이동하고 브라우저 뒤로가기(`AF-02`)가 정상 복원되는지 확인한다.
 
 ---
 
