@@ -1,92 +1,68 @@
-이 프로젝트는 [`EasyNext`](https://github.com/easynext/easynext)를 사용해 생성된 [Next.js](https://nextjs.org) 프로젝트입니다.
+# HobbyFind-Starter
 
-## Getting Started
+새로운 취미를 가볍게 둘러보고 관심 분야를 찾아볼 수 있는 취미 탐색 웹사이트입니다. 회원가입 없이 운동형, 지능형, 예술형 카테고리의 취미 18가지를 확인할 수 있습니다.
 
-개발 서버를 실행합니다.<br/>
-환경에 따른 명령어를 사용해주세요.
+**라이브 데모:** [hobbyfind-starter-nu.vercel.app](https://hobbyfind-starter-nu.vercel.app/)
+
+## 주요 기능
+
+- 18개 취미를 카드 그리드로 탐색
+- 운동형·지능형·예술형 카테고리별 필터링과 전용 페이지
+- 로컬 이미지와 정적 데이터를 사용해 콘텐츠 표시
+- 모바일, 태블릿, 데스크톱 화면에 대응하는 반응형 레이아웃
+- 잘못된 경로, 빈 목록, 이미지 로드 실패를 위한 안내 및 폴백
+
+## 페이지
+
+| 경로 | 설명 |
+| --- | --- |
+| `/` | Hero, 카테고리 필터, 전체 취미 목록 |
+| `/category/sports` | 운동형 취미 6가지 |
+| `/category/intellectual` | 지능형 취미 6가지 |
+| `/category/artistic` | 예술형 취미 6가지 |
+| 그 외 경로 | 404 안내 페이지 |
+
+## 기술 스택
+
+- Next.js 16 (App Router)
+- React 19, TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+
+## 로컬 실행
+
+저장소를 내려받고 프로젝트 디렉터리에서 의존성을 설치합니다.
+
+```bash
+git clone https://github.com/euansterling/hobbyfind-starter.git
+cd hobbyfind-starter
+npm install
+```
+
+개발 서버를 실행합니다.
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-브라우저에서 [http://localhost:3000](http://localhost:3000)을 열어 결과를 확인할 수 있습니다.
-
-`app/page.tsx` 파일을 수정하여 페이지를 편집할 수 있습니다. 파일을 수정하면 자동으로 페이지가 업데이트됩니다.
-
-## 기본 포함 라이브러리
-
-- [Next.js](https://nextjs.org)
-- [React](https://react.dev)
-- [Tailwind CSS](https://tailwindcss.com)
-- [TypeScript](https://www.typescriptlang.org)
-- [ESLint](https://eslint.org)
-- [Prettier](https://prettier.io)
-- [Shadcn UI](https://ui.shadcn.com)
-- [Lucide Icon](https://lucide.dev)
-- [date-fns](https://date-fns.org)
-- [react-use](https://github.com/streamich/react-use)
-- [es-toolkit](https://github.com/toss/es-toolkit)
-- [Zod](https://zod.dev)
-- [React Query](https://tanstack.com/query/latest)
-- [React Hook Form](https://react-hook-form.com)
-- [TS Pattern](https://github.com/gvergnaud/ts-pattern)
+브라우저에서 [http://localhost:3000](http://localhost:3000)을 엽니다.
 
 ## 사용 가능한 명령어
 
-한글버전 사용
+| 명령어 | 설명 |
+| --- | --- |
+| `npm run dev` | 개발 서버 실행 |
+| `npm run lint` | ESLint 검사 |
+| `npm run build` | 프로덕션 빌드 |
+| `npm run start` | 프로덕션 서버 실행 (`npm run build` 실행 후) |
 
-```sh
-easynext lang ko
-```
+## 프로젝트 구조
 
-최신버전으로 업데이트
-
-```sh
-npm i -g @easynext/cli@latest
-# or
-yarn add -g @easynext/cli@latest
-# or
-pnpm add -g @easynext/cli@latest
-```
-
-Supabase 설정
-
-```sh
-easynext supabase
-```
-
-Next-Auth 설정
-
-```sh
-easynext auth
-
-# ID,PW 로그인
-easynext auth idpw
-# 카카오 로그인
-easynext auth kakao
-```
-
-유용한 서비스 연동
-
-```sh
-# Google Analytics
-easynext gtag
-
-# Microsoft Clarity
-easynext clarity
-
-# ChannelIO
-easynext channelio
-
-# Sentry
-easynext sentry
-
-# Google Adsense
-easynext adsense
+```text
+src/
+├── app/                 # 홈, 카테고리, 오류 페이지
+├── components/          # 화면 및 기능 컴포넌트
+└── data/hobbies.ts      # 카테고리와 취미 정적 데이터
+public/thumbnails/       # 취미 썸네일 이미지
 ```
