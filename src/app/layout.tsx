@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Header from '@/components/Header';
 import './globals.css';
 import Providers from './providers';
 
@@ -16,7 +17,10 @@ export default function RootLayout({
   return (
     <html lang="ko" suppressHydrationWarning>
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
-        <Providers>{children}</Providers>
+        <Providers>
+          <Header />
+          <main>{children}</main>
+        </Providers>
       </body>
     </html>
   );
