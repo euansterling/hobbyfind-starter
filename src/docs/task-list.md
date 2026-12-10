@@ -84,9 +84,9 @@
 
 루트 페이지 상단에 서비스 소개 Hero 섹션과 탐색 스크롤 동선, 경량 Fade-in 모션을 완성한다.
 
-- \[ \] **Hero 섹션 UI 및 레이아웃 구현 (`FR-04`, `UC-01`):** `src/components/Hero.tsx` (`Client`)를 구현하여 서비스 소개 타이틀, 보조 문구, `취미 탐색하기` 버튼, 편집형 시각 영역을 Desktop 2단 / Mobile 1단 구성으로 배치한다.
-- \[ \] **Framer Motion Fade-in 및 스크롤 이동 (`FR-04`, `NFR-03`):** Hero 진입 시 `400~600ms` Fade-in 효과를 적용(`prefers-reduced-motion` 존중)하고, `취미 탐색하기` 버튼 클릭 시 `HobbyExplorer` 영역으로 부드럽게 스크롤되도록 연결한다.
-- \[ \] **Iteration 3 검증 (`FR-04`, `FR-06`, `NFR-03`):** 루트 진입 시 Hero 애니메이션이 자연스럽게 실행되고, `취미 탐색하기` 버튼으로 목록 스크롤 후 필터 칩을 눌러도 Hero와 URL(`/`)이 그대로 유지되는지 확인한다.
+- \[x\] **Hero 섹션 UI 및 레이아웃 구현 (`FR-04`, `UC-01`):** `src/components/Hero.tsx` (`Client`)를 구현하여 서비스 소개 타이틀, 보조 문구, `취미 탐색하기` 버튼, 편집형 시각 영역을 Desktop 2단 / Mobile 1단 구성으로 배치한다.
+- \[x\] **Framer Motion Fade-in 및 스크롤 이동 (`FR-04`, `NFR-03`):** Hero 진입 시 `400~600ms` Fade-in 효과를 적용(`prefers-reduced-motion` 존중)하고, `취미 탐색하기` 버튼 클릭 시 `HobbyExplorer` 영역으로 부드럽게 스크롤되도록 연결한다.
+- \[x\] **Iteration 3 검증 (`FR-04`, `FR-06`, `NFR-03`):** 루트 진입 시 Hero 애니메이션이 자연스럽게 실행되고, `취미 탐색하기` 버튼으로 목록 스크롤 후 필터 칩을 눌러도 Hero와 URL(`/`)이 그대로 유지되는지 확인한다.
 
 ---
 
