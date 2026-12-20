@@ -1,6 +1,7 @@
 # HobbyFind-Starter
 
-새로운 취미를 가볍게 둘러보고 관심 분야를 찾아볼 수 있는 취미 탐색 웹사이트입니다. 회원가입 없이 운동형, 지능형, 예술형 카테고리의 취미 18가지를 확인할 수 있습니다.
+[코딩 몰라도 누구나 가능! AI로 나만의 서비스 만들기](https://fastcampus.co.kr/b2g_kdc_game) 강의의 과제입니다.
+새로운 취미를 가볍게 둘러보고 관심 분야를 찾아볼 수 있는 취미 탐색 웹사이트로서, 회원가입 없이 운동형, 지능형, 예술형 카테고리의 취미 18가지를 확인할 수 있습니다.
 
 **라이브 데모:** [hobbyfind-starter-nu.vercel.app](https://hobbyfind-starter-nu.vercel.app/)
 
